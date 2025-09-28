@@ -1,7 +1,11 @@
 <!DOCTYPE html> <!--this is document type declaration-->
 <html>
   <head> 	<!--the head holds general info 'metadata' of the webpage--> 
-    	<title> Hello world ! </title>   <!--sets the title of the page--> 
+    <meta charset="UTF-8" />  <!--sets the character encoding for the HTML document to UTF-8-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!--makes your web page look good on all devices (responsive web design)-->
+    <link rel="stylesheet" href="style.css"/>
+    	
+    <title> Hello world ! </title>   <!--sets the title of the page--> 
   </head>
     <body> <!--the body carries all the content of the webpage-->
           <h1> This is my first application ! </h1> 
@@ -135,5 +139,113 @@
       </tr>
     </table>
 
+    <nav>
+     <a href="/html/> HTML </a>
+     <a href="/css/> CSS </a>
+     <a href="/js/> JavaScript </a>
+     <a href="/jquery/> jQuery </a>
+    </nav> 
+    <!--the nav element is used to define a set of navigation links-->
+
+    <section>
+     <h1> Contact information <h1>
+     <p> Go My Code is an EdTech Startup.. </p>
+    </section>
+    <!--the section element is used to define a section in a document-->
+
+    <article>
+     <h1> What is the perks of being a Web Developer? <h1>
+      <!-- Article contents -->
+    </article>
+    <!--the article element is used to define an article-->
+    
+
+     <form>
+      <label>Name:</label>
+      <input type="text" name="first name" placeholder="Type your name here" />
+      
+      <label>Number:</label>
+      <input type="number" name="number" value="23123456" />
+      
+      <label>Birth Date:</label>
+      <input type="date" name="birthday" />
+      
+      <label>Password:</label>
+      <input type="password" name="password" />
+      
+      <input type="submit" value="Submit" />
+    </form>
+    <!--the form element is used to create an HTML form for user input-->
+  
+      <select>
+        <option value="WebTrack">Web Track</option>
+        <option value="AITrack">AI Track</option>
+        <option value="GameTrack">Game Track</option>
+        <option value="DataScienceTrack">Data Science Track</option>
+      </select>
+      <!--the select element is used to create a drop-down list-->
+
+      <textarea name="message" cols="30" rows="5">
+        Welcome to GoMyCode
+      </textarea>
+      <!--the textarea element is used to create a multi-line text input control-->
+      
+    <form>
+      <label>First Name:</label>
+      <input type="text" name="firstName" />
+      
+
+      <label>Last Name:</label>
+      <input type="text" name="lastName" id="lastName" />
+      
+
+      <!-- This button will submit the form, causing the page to redirect -->
+      <button type="submit">Submit Name</button>
+    </form>
+
+    <h1 style="color: aqua">Hello World</h1>
+    <p style="border: 1px blue; color: crimson">
+          This is my first paragraph
+    </p>
+
+    <h1 class="title">Welcome to my blog</h1>
+		<p class="title">
+			Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis
+			ratione alias, eaque temporibus tenetur similique accusamus quas
+		</p>
+		<h1>I am a super web developer</h1>
+    
+    <h1 id="blue-bordered">Now we are using an Id Selector</h1>
+
+
+    <div class="box">
+      <p>Text in .box</p>
+    </div>
+    <p>Text not in .box</p>
+
+    <article>
+     <h1>A heading</h1>
+     <p>I am a paragraph.</p>
+     <div>I am a div</div>
+     <p>I am another paragraph.</p>
+   </article>
+
+   <article>
+     <h1>A heading</h1>
+     <p>Veggies es bonus vobis, proinde vos postulo essum magis kohlrabi welsh onion daikon amaranth tatsoi tomatillo melon azuki bean garlic
+      </p>
+
+     <p>Gumbo beet greens corn soko endive gumbo gourd. Parsley shallot courgette tatsoi pea sprouts fava bean collard
+     greens dandelion okra wakame tomato. Dandelion cucumber earthnut pea peanut soko zucchini.
+      </p>
+    </article>
+
+    <article>
+     <h2>A heading</h2>
+     <p>I am a paragraph.</p>
+     <div>I am a div</div>
+     <p>I am another paragraph.</p>
+    </article>
+    
   </body>
 </html>
